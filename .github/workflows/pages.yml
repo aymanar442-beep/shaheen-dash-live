@@ -20,7 +20,7 @@ jobs:
     steps:
       - name: Checkout deployment repository
         uses: actions/checkout@v4
-      - name: Checkout SHAHEEN source (public source repository)
+      - name: Checkout SHAHEEN source (private source repository)
         uses: actions/checkout@v4
         with:
           repository: aymanar442-beep/games
