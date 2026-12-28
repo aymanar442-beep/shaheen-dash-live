@@ -26,6 +26,7 @@ jobs:
           repository: aymanar442-beep/games
           ref: main
           path: source
+          token: ${{ secrets.SOURCE_REPO_TOKEN || github.token }}
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
