@@ -20,6 +20,7 @@ jobs:
     steps:
       - name: Checkout deployment repository
         uses: actions/checkout@v4
+      # Build the approved game source from games/main; source stays private.
       - name: Checkout SHAHEEN source (private source repository)
         uses: actions/checkout@v4
         with:
